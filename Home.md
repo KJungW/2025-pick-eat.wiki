@@ -23,15 +23,15 @@
 **프런트 팀원**
 | Frontend | Frontend | Frontend |
 |:----:|:----:|:----:|
-| 프로필 | 프로필 | 프로필 |
-| 머핀 | 수이 | 카멜 |
+| <img src="https://github.com/user-attachments/assets/8ef4ddbd-d041-4f06-8d0d-134e8e8c5569" width="120" height="120"> | <img src="https://github.com/user-attachments/assets/2cadab23-4bb0-4cb9-9e02-1808843e834e" width="120" height="120"> | <img src="https://github.com/user-attachments/assets/2e1e32f8-30b2-4534-81d5-6424808aa40a" width="120" height="120"> |
+| [머핀](https://github.com/minji2219) | [수이](https://github.com/shuyeon) | [카멜](https://github.com/dev-dino22) |
 
 <br>
 
 **백엔드 팀원**
 | Backend | Backend | Backend | Backend |
 |:----:|:----:|:----:|:----:|
-| 프로필 | 프로필 | 프로필 | 프로필 |
-| 몽이 | 슬링키 | 애드 | 랜디 |
+| <img src="https://github.com/user-attachments/assets/ead4bda5-6354-450f-9c48-31dfe336d919" width="120" height="120"> | <img src="https://github.com/user-attachments/assets/b9ce3e53-4b2a-4f43-93ad-d729c7b0a96c" width="120" height="120"> | <img src="https://github.com/user-attachments/assets/cee0b677-dcf7-41ce-ab98-5a344ed07adf" width="120" height="120"> | <img src="https://github.com/user-attachments/assets/7d93584e-1cbc-4f38-8eca-992fe981cf85" width="120" height="120"> |
+| [몽이](https://github.com/wodnd0131) | [슬링키](https://github.com/supernovaMK) | [애드](https://github.com/jinu0328) | [랜디](https://github.com/KJungW) |
 
 <br>
