@@ -17,6 +17,8 @@
 <br>
 
 ## 🤝 팀원 소개
+<img width="245" height="374" alt="image" src="https://github.com/user-attachments/assets/4c112179-0445-400b-bc8f-df9191cbae05" />
+<br>
 
 <br>
 
@@ -35,3 +37,4 @@
 | [몽이](https://github.com/wodnd0131) | [슬링키](https://github.com/supernovaMK) | [에드](https://github.com/jinu0328) | [랜디](https://github.com/KJungW) |
 
 <br>
+
