@@ -1,6 +1,6 @@
 # Architecture
 
-![PickEat](https://github.com/user-attachments/assets/ac3736c0-9359-4a1e-8e85-f48a4d009c81)
+![PickEat](https://github.com/user-attachments/assets/0814c207-916c-48a1-a838-e36155573e18)
 
 # Logging & Monitoring
 
