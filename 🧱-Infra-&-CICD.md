@@ -1,7 +1,10 @@
 # Architecture
 
-<img alt="PickEat-Architecture" src="https://github.com/user-attachments/assets/38630fe0-8c35-41a9-8da6-f1b60bb5fcc1" />
+![PickEat](https://github.com/user-attachments/assets/ac3736c0-9359-4a1e-8e85-f48a4d009c81)
 
+# Logging & Monitoring
+
+![Loggin_Monitoring](https://github.com/user-attachments/assets/0e55b749-c0f7-4fa3-ba98-652e67b1a0bb)
 
 # CICD
 
