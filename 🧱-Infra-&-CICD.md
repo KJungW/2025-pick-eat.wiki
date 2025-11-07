@@ -1,10 +1,10 @@
 # Architecture
 
-<img width="1200" height="650" alt="PickEat - Page 1 (1)" src="https://github.com/user-attachments/assets/b288a05b-af8f-489b-bf39-22f87210bd1c" />
+<img  width="750" height="400" alt="PickEat - Page 1 (1)" src="https://github.com/user-attachments/assets/b288a05b-af8f-489b-bf39-22f87210bd1c" />
 
 # Logging & Monitoring
 
-<img width="1200" height="650" alt="Pickeat_Monitoring - Page 1" src="https://github.com/user-attachments/assets/a99b381b-9b8b-462e-816f-78b374e5ebce" />
+<img  width="750" height="400" alt="Pickeat_Monitoring - Page 1" src="https://github.com/user-attachments/assets/a99b381b-9b8b-462e-816f-78b374e5ebce" />
 
 # CICD
 
